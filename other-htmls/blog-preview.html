@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <link rel="stylesheet" href="../css/blog.css">
+   <title>Purity Solar Inverter| Blog Preview</title>
+   <style>
+      @media (min-width: 800px) {
+       * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 2rem;
+  margin: 0;
+  display: block !important; /* override any flex/grid on body */
+}
+
+.blog-container {
+  max-width: 100%;
+  width: 100%;
+  font-size: 2.5;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  display: block !important; /* override any parent layout */
+}
+
+.blog-container h2 {
+  font-size: 3.5rem;
+  text-align: center;
+}
+
+.blog-post {
+  display: block !important;
+  widtsparent;
+  max-width: 100%;
+  padding: 2rem;
+  margin: 0;
+}
+
+.blog-post img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.blog-post h2, .blog-post p {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+}
+   </style>
+   
+</head>
+<body>
+   <main class="blog-container">
+    <article class="blog-post">
+      <img src="https://picsum.photos/600/400" alt="Placeholder Image" alt="2.5kVA Inverter Installation at Omole Phase 2">
+      <h2>2.5kVA Inverter Installation at Omole Phase 2</h2>
+      <p>We successfully installed a 2.5kVA inverter system at Omole Phase 2, near Redemption Camp. This installation ensures uninterrupted power supply for our client, showcasing our commitment to reliable energy solutions.</p>
+    </article>
+   </main>   
+   <!-- Height Sender -->
+   <script>
+  function resizeIframe() {
+    const height = document.body.scrollHeight;
+    window.parent.postMessage({ iframeHeight: height }, "*");
+  }
+
+  window.addEventListener("load", resizeIframe);
+  window.addEventListener("resize", resizeIframe);
+</script>
+<script>
+  window.addEventListener('message', (event) => {
+    if (event.data.action === 'setTheme') {
+      const isLight = event.data.theme === 'light';
+      document.body.classList.toggle('light-mode', isLight);
+    }
+  });
+</script>
+</body>
+</html>

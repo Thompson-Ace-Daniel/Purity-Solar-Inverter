@@ -1,0 +1,116 @@
+[
+  {
+    "package": "1",
+    "image": "package-1.jpg",
+    "items": [
+      { "item": "1kva Inverter", "price": "₦145,000" },
+      { "item": "220ah Battery", "price": "₦310,000" },
+      { "item": "2pcs 300w solar panels", "price": "₦210,000" },
+      { "item": "Solar charge controller", "price": "₦25,000" },
+      { "item": "Solar Cable & Accessories", "price": "₦55,000" },
+      { "item": "Installation cost", "price": "₦45,000" }
+    ],
+    "total": "₦790,000"
+  },
+  {
+    "package": "2",
+    "image": "package-2.jpg",
+    "items": [
+      { "item": "1.5kva Inverter (24v)", "price": "₦270,000" },
+      { "item": "2pcs 220ah battery", "price": "₦620,000" },
+      { "item": "Battery Rack", "price": "₦18,000" },
+      { "item": "4pcs 300w Solar panels", "price": "₦420,000" },
+      { "item": "Solar charge controller", "price": "₦45,000" },
+      { "item": "Cable & Rack", "price": "₦65,000" },
+      { "item": "Installation", "price": "₦60,000" }
+    ],
+    "total": "₦1,498,000"
+  },
+  {
+    "package": "3",
+    "image": "package-3.jpg",
+    "items": [
+      { "item": "2kva Inverter (24v)", "price": "₦280,000" },
+      { "item": "2pcs 220ah battery", "price": "₦620,000" },
+      { "item": "Battery Rack", "price": "₦18,000" },
+      { "item": "4pcs 300w Solar panels", "price": "₦420,000" },
+      { "item": "Solar charge controller", "price": "₦45,000" },
+      { "item": "Cable & Rack", "price": "₦65,000" },
+      { "item": "Installation", "price": "₦60,000" }
+    ],
+    "total": "₦1,508,000"
+  },
+  {
+    "package": "4",
+    "image": "package-4.jpg",
+    "items": [
+      { "item": "2.5kva Inverter (24v)", "price": "₦320,000" },
+      { "item": "2pcs 220ah battery", "price": "₦620,000" },
+      { "item": "Battery Rack", "price": "₦18,000" },
+      { "item": "4pcs 300w Solar panels", "price": "₦420,000" },
+      { "item": "60A Mppt Solar charge controller", "price": "₦175,000" },
+      { "item": "Cable & Rack", "price": "₦65,000" },
+      { "item": "Installation", "price": "₦60,000" }
+    ],
+    "total": "₦1,678,000"
+  },
+  {
+    "package": "5",
+    "image": "package-5.jpg",
+    "items": [
+      { "item": "3.5kva Inverter (48v)", "price": "₦550,000" },
+      { "item": "4pcs 220ah battery", "price": "₦1,240,000" },
+      { "item": "Battery Rack", "price": "₦28,000" },
+      { "item": "8pcs 300w Solar panels", "price": "₦840,000" },
+      { "item": "60A Mppt Solar charge controller", "price": "₦175,000" },
+      { "item": "Cable & Rack", "price": "₦85,000" },
+      { "item": "Installation", "price": "₦90,000" }
+    ],
+    "total": "₦3,008,000"
+  },
+  {
+    "package": "6",
+    "image": "package-6.jpg",
+    "items": [
+      { "item": "5kva Inverter (48v)", "price": "₦850,000" },
+      { "item": "4pcs 220ah battery", "price": "₦1,240,000" },
+      { "item": "Battery Rack", "price": "₦28,000" },
+      { "item": "9pcs 300w Solar panels", "price": "₦945,000" },
+      { "item": "80A Mppt Solar charge controller", "price": "₦250,000" },
+      { "item": "Breakers and changeover switch", "price": "₦45,000" },
+      { "item": "Cable & Rack", "price": "₦85,000" },
+      { "item": "Installation", "price": "₦95,000" }
+    ],
+    "total": "₦3,538,000"
+  },
+  {
+    "package": "7",
+    "image": "package-7.jpg",
+    "items": [
+      { "item": "7.5kva Inverter (96v)", "price": "₦1,050,000" },
+      { "item": "8pcs 220ah battery", "price": "₦2,480,000" },
+      { "item": "Battery Rack", "price": "₦55,000" },
+      { "item": "15pcs 300w Solar panels", "price": "₦1,575,000" },
+      { "item": "120A Solar charge controller", "price": "₦290,000" },
+      { "item": "Installation Accessories", "price": "₦65,000" },
+      { "item": "Cable & Rack", "price": "₦120,000" },
+      { "item": "Installation", "price": "₦125,000" }
+    ],
+    "total": "₦5,640,000"
+  },
+  {
+    "package": "8",
+    "image": "package-8.jpg",
+    "items": [
+      { "item": "10kva Inverter (120v)", "price": "₦1,450,000" },
+      { "item": "10pcs 220ah battery", "price": "₦3,310,000" },
+      { "item": "Battery Rack", "price": "₦75,000" },
+      { "item": "20pcs 300w Solar panels", "price": "₦2,100,000" },
+      { "item": "Solar charge controller", "price": "₦545,000" },
+      { "item": "Installation Accessories", "price": "₦95,000" },
+      { "item": "Cable & Rack", "price": "₦120,000" },
+      { "item": "Installation", "price": "₦180,000" }
+    ],
+    "total": "₦7,825,000"
+  }
+]
